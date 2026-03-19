@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>My Planner</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background-image: url("PUT-YOUR-BACKGROUND-LINK-HERE");
+  background-size: cover;
+  background-position: center;
+}
+
+/* صندوق التقويم */
+.calendar-box {
+  max-width: 420px;
+  margin: 60px auto;
+  background: linear-gradient(180deg,#ffd6e7,#fff);
+  border-radius: 30px;
+  padding: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* العنوان */
+.header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#b8860b;
+  font-weight:bold;
+}
+
+/* الشبكة */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:8px;
+  margin-top:10px;
+}
+
+.day {
+  padding:10px;
+  border-radius:12px;
+  background:#fff;
+  text-align:center;
+}
+
+/* اليوم الذهبي */
+.gold {
+  background: linear-gradient(145deg,#ffd700,#b8860b);
+  color:white;
+  font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="calendar-box">
+
+<div class="header">
+<button>◀</button>
+<h3>June 2025</h3>
+<button>▶</button>
+</div>
+
+<div class="grid">
+<div>Sun</div><div>Mon</div><div>Tue</div>
+<div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+</div>
+
+<div class="grid">
+<div class="day">1</div>
+<div class="day">2</div>
+<div class="day">3</div>
+<div class="day gold">4</div>
+<div class="day">5</div>
+<div class="day">6</div>
+<div class="day">7</div>
+</div>
+
+</div>
+
+</body>
+</html>
